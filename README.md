@@ -1,2 +1,37 @@
-# Iris_Classification_Project
-Iris Flower Classification using Machine Learning with Logistic Regression. Built using Python, Pandas, Scikit-learn, Matplotlib, and Seaborn. This project classifies Iris species based on sepal and petal measurements and evaluates performance using accuracy, confusion matrix, and classification report
+# CodeAlpha - Iris Flower Classification (Task 1)
+
+## 📌 Project Overview
+This project is part of the CodeAlpha Data Science Internship Task 1.
+The goal is to build a Machine Learning model that classifies Iris flowers into:
+- Iris-setosa
+- Iris-versicolor
+- Iris-virginica
+
+based on flower measurements.
+
+## 📂 Dataset
+Dataset used: Iris.csv (downloaded from Kaggle)
+
+Features:
+- SepalLengthCm
+- SepalWidthCm
+- PetalLengthCm
+- PetalWidthCm
+
+Target:
+- Species
+
+## ⚙️ Machine Learning Algorithm Used
+- Logistic Regression
+
+## 📊 Model Evaluation
+The model is evaluated using:
+- Accuracy Score
+- Confusion Matrix
+- Classification Report
+
+## ▶️ How to Run the Project
+
+### 1. Install dependencies
+```bash
+pip install -r requirements.txt
